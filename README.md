@@ -12,6 +12,14 @@ The Attendance Tracking App is a modern web application designed to simplify eve
 - **Responsive Design**: Works seamlessly across all devices
 - **Easy-to-Use Interface**: Intuitive user experience
 
+## 📸 Application Screenshots
+
+<p align="center">
+  <img src="./Screenshots/dashboard.png" width="100%" />
+  <img src="./Screenshots/students.png" width="100%" />
+  <img src="./Screenshots/attendance.png" width="100%" />
+</p>
+
 ## 🛠 Technology Stack
 
 - **Frontend**: 
